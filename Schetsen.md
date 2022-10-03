@@ -33,8 +33,12 @@ https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-9
 # Advanced grid
 
 ## Grid 1
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-1.html
+Door te werken met 3 kolommen, kon ik de blokken goed positioneren.
 
 ## Grid 2
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-2.html
+Ik heb gewerkt met 5 rijen. De `header` en `nav` staan beide in de 2e rij. Echter heb ik ze nu dezelfde `grid-area` naam gegeven zodat ze over elkaar lagen. Vervolgens heb ik de `nav` met `transform: rotate(25deg)` bewerkt en de `header` met `transform: rotate(-25deg)`. Ook heb ik de `nav` een `z-index: 2` en de `header` een `z-index: 1` gegeven.
 
 ## Grid 3
 
