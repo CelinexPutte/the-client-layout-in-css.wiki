@@ -4,7 +4,8 @@
 
 Eigenlijk heb ik voor alle grids dezelfde methode gebruikt.
 
-`body {
+`<style>
+body {
         display: grid;
         grid-template-columns: 1fr 3fr;
         grid-template-rows: 1fr 3fr 1fr;
@@ -17,7 +18,8 @@ Eigenlijk heb ik voor alle grids dezelfde methode gebruikt.
         margin: 0 auto;
         max-width: 20em;
         height: 100vh;
-      }`
+      }
+</style>`
 
 # Advanced grid
 
