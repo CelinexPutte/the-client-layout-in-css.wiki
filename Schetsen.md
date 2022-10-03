@@ -7,11 +7,14 @@ Eigenlijk heb ik voor alle grids dezelfde methode gebruikt. Eerst zet ik op de b
 Daarna gebruik ik `grid-template-areas` en `grid-area` om de posities te bepalen.
 
 Als laatste heb ik onderstaande code gebruikt voor de opmaak zodat het op het voorbeeld lijkt:
-`gap: 0.5em;
+`
+body {
+gap: 0.5em;
  padding: 0.5em;
  margin: 0 auto;
  max-width: 20em;
- height: 100vh;`
+ height: 100vh;
+}`
 
 # Advanced grid
 
