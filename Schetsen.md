@@ -6,15 +6,29 @@ Eigenlijk heb ik voor alle grids dezelfde methode gebruikt. Eerst zet ik op de b
 
 Daarna gebruik ik `grid-template-areas` en `grid-area` om de posities te bepalen.
 
-Als laatste heb ik onderstaande code gebruikt voor de opmaak zodat het op het voorbeeld lijkt:
-`
-body {
-gap: 0.5em;
- padding: 0.5em;
- margin: 0 auto;
- max-width: 20em;
- height: 100vh;
-}`
+Als laatste heb ik nog wat met de marge voor de opmaak gedaan, zodat het op het voorbeeld lijkt.
+
+De directe linkjes vind je hieronder:
+
+## Grid 1
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html
+## Grid 2
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html
+## Grid 3
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-3.html
+## Grid 4
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-4.html
+## Grid 5
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-5.html
+## Grid 6
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html
+## Grid 7
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-7.html
+## Grid 8
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-8.html
+## Grid 9
+https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-9.html
+
 
 # Advanced grid
 
