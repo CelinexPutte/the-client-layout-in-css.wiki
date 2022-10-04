@@ -52,6 +52,10 @@ https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-la
 
 ## Grid 4
 
+Hierbij had ik wat hulp nodig. Ik heb de site https://bennettfeely.com/clippy/ gebruikt om de vormen te maken. Na een beetje spelen met de getallen, is het gelukt om het grid te maken. Ik heb 3 rijen gemaakt hiervoor. Als laatste heb ik de `gap` groter gemaakt om de witruimtes gelijk te maken.
+
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-4.html
+
 ## Grid 5
 
 ## Grid 6
