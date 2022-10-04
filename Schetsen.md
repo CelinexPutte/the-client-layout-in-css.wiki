@@ -64,6 +64,10 @@ https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-la
 
 ## Grid 6
 
+Ook nu heb ik weer op elke lijn een rij/kolom gezet. De `nav` en de `header` hebben een hogere `z-index` gekregen. Vervolgens heb ik bij de `main` de `margin-bottom` aangepast en bij de `footer` de `margin-top`. Bij het testen zag ik dat de `header` veel te groot was. Nadat ik de `font-size` kleiner had gemaakt, werkte het wel.
+
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-6.html
+
 ## Grid 7
 
 ## Grid 8
