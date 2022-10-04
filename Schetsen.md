@@ -76,4 +76,8 @@ https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-la
 
 ## Grid 8
 
+Met `clip-path` heb ik de aparte `header` en de `footer` vorm gegeven. Vervolgens heb ik op de `main` een margin gezet zodat er een witte rand omheen kwam.
+
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-8.html
+
 ## Grid 9
