@@ -32,6 +32,8 @@ https://celinexputte.github.io/the-client-layout-in-css/src/basic/basic-layout-9
 
 # Advanced grid
 
+![advanced-layout-grid](https://user-images.githubusercontent.com/112859814/193790287-0fd9c784-d6f9-4777-813f-6db639a4c42f.jpg)
+
 ## Grid 1
 
 Door te werken met 3 kolommen, kon ik de blokken goed positioneren.
