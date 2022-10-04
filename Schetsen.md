@@ -70,6 +70,10 @@ https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-la
 
 ## Grid 7
 
+Ik kwam niet uit met de lijnen als ik de `nav` en `footer` ging draaien. Uiteindelijk heb ik dus weer `clip-path` gebruikt om er ruitjes van te maken. Met `z-index` heb ik ze weer over elkaar heen gezet.
+
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-7.html
+
 ## Grid 8
 
 ## Grid 9
