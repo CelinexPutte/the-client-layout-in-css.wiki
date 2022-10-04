@@ -81,3 +81,7 @@ Met `clip-path` heb ik de aparte `header` en de `footer` vorm gegeven. Vervolgen
 https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-8.html
 
 ## Grid 9
+
+Eerst heb ik met `clip-path` de cirkels gemaakt. Dit bleek niet de juiste optie te zijn. Uiteindelijk heb ik met `border-radius` gewerkt en vervolgens de tekst gecentreerd.
+
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-9.html
