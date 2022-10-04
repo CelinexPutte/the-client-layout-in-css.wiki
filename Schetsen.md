@@ -58,6 +58,10 @@ https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-la
 
 ## Grid 5
 
+Op elke lijn heb ik een rij/kolom gezet. Door vervolgens met de `z-index` te werken kon ik de blokken over elkaar heen laten plaatsen.
+
+https://celinexputte.github.io/the-client-layout-in-css/src/advanced/advanced-layout-5.html
+
 ## Grid 6
 
 ## Grid 7
